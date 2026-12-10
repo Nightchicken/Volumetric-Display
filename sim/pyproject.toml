@@ -1,0 +1,9 @@
+[project]
+name = "pov-sim"
+version = "0.1.0"
+description = "3D simulator of the POV spinner's voxel volume"
+requires-python = ">=3.10"
+dependencies = ["numpy", "pyvista>=0.43"]
+
+[tool.uv]
+package = false
